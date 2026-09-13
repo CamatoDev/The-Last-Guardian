@@ -9,7 +9,7 @@ public class CompleteLevel : MonoBehaviour
     //pour le fondu 
     public SceneFader sceneFader;
 
-    public string levelToLoad = "MainMenu";
+    public string levelToLoad = "LevelSelector";
 
     //pour le text du nombre d'ennemis tués 
     public Text EnemyKillNumberText;

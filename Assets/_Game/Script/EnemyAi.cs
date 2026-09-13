@@ -58,7 +58,7 @@ public class EnemyAi : MonoBehaviour
         if (!isDeath)
         {
             //on cherche le joueur tout le temps 
-            Target = GameObject.Find("Player").transform;
+            Target = GameObject.FindGameObjectWithTag("Player").transform;
 
             // distance entre le joueur et l'ennemi pour les différentes actions à effectuer 
             Distance = Vector3.Distance(Target.position, transform.position);

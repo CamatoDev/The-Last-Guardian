@@ -7,7 +7,7 @@ public class PauseMenu : MonoBehaviour
 {
     //pour le fondu 
     public SceneFader sceneFader;
-    public string levelToLoad = "MainMenu";
+    public string levelToLoad = "LevelSelector";
 
     public GameObject pauseUI;
 

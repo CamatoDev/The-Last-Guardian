@@ -1,11 +1,8 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
+using DG.Tweening;
 
 public class HealtBoost : MonoBehaviour
 {
-    //ditance où on reçoit les effets du boost
-    public float BoostRange = 1.5f;
     //valeur du boost
     public float TheBoost = 50f;
 
@@ -15,7 +12,10 @@ public class HealtBoost : MonoBehaviour
     private void Start()
     {
         //on recupère le joueur comme étant la cible
-        Target = GameObject.Find("Player").transform;
+        Target = GameObject.FindGameObjectWithTag("Player").transform;
+
+        // Effet de pulsation pour le boost de vie
+        transform.DOScale(transform.localScale * 1.1f, 0.5f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
     }
 
     private void OnCollisionEnter(Collision collision)

@@ -1,11 +1,8 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
+using DG.Tweening;
 
 public class PowerBoost : MonoBehaviour
 {
-    //ditance où on reçoit les effets du boost
-    public float BoostRange = 2.5f;
     //valeur du boost
     public float TheBoost = 2f;
 
@@ -17,7 +14,10 @@ public class PowerBoost : MonoBehaviour
     private void Start()
     {
         //on recupère le joueur comme étant la cible
-        Target = GameObject.Find("Player").transform;
+        Target = GameObject.FindGameObjectWithTag("Player").transform;
+
+        // Effet de pulsation pour le boost de force
+        transform.DOScale(transform.localScale * 1.1f, 0.5f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
     }
 
     private void OnCollisionEnter(Collision collision)

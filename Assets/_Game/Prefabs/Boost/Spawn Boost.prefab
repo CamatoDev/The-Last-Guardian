@@ -24,12 +24,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4593698909177963687}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 274.20145, y: 1.21, z: 182.52792}
   m_LocalScale: {x: 1.5, y: 1.5, z: 1.5}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4444045765731643481
 MonoBehaviour:
@@ -43,5 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da8c28f150ac4f143a89410b75dec1e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cubePrefab: {fileID: 0}
-  size: {x: 0, y: 0, z: 0}
+  cubePrefab: {fileID: 6313428143953813254, guid: 36ec7cfd708c6c545b14c8efacafaee3,
+    type: 3}
+  size: {x: 25, y: 2, z: 25}
