@@ -14,7 +14,8 @@ public class MainMenu : MonoBehaviour
     //pour le panel des option
     public GameObject OptionPanel;
     //pour la musique
-    public AudioSource MusicAudioSource;
+    [SerializeField]
+    private AudioSource MusicAudioSource;
     public Slider MusicSlider;
     public Text VolumeMusicText;
     //pour les effets
@@ -32,6 +33,7 @@ public class MainMenu : MonoBehaviour
     {
         VolumeMusicChange();
         NameTag = PlayerPrefs.GetString("nameTag", "INCONU");
+        MusicAudioSource = GameObject.Find("Audio MenuMusic").GetComponent<AudioSource>();
     }
 
     private void Update()
@@ -58,6 +60,8 @@ public class MainMenu : MonoBehaviour
     {
         //lancement du menu des option (controle du volume, la qualité graphique)
         OptionPanel.SetActive(true);
+        MusicSlider.value = MusicAudioSource.volume;
+        VolumeMusicText.text = "Volume " + (MusicAudioSource.volume * 100).ToString("00") + " %";
     }
 
     //fonction pour lire le tutoriel du jeu 

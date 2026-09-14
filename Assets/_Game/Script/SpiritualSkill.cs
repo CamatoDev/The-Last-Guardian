@@ -100,7 +100,7 @@ public class SpiritualSkill : MonoBehaviour
     IEnumerator ShotColdown()
     {
         Shot.interactable = false;
-        yield return new WaitForSeconds(1f);
+        yield return new WaitForSeconds(1.8f);
         Shot.interactable = true;
     }
 
@@ -108,7 +108,7 @@ public class SpiritualSkill : MonoBehaviour
     IEnumerator ExplosionColdown()
     {
         Explosion.interactable = false;
-        yield return new WaitForSeconds(2.5f);
+        yield return new WaitForSeconds(2.8f);
         Explosion.interactable = true;
     }
 }

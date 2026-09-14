@@ -235,5 +235,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9478ea40b3ac4f41a3f47a5f2d31b8c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  TheBoost: 50
+  TheBoost: 30
   Target: {fileID: 0}
